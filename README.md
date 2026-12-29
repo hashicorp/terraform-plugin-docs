@@ -42,6 +42,17 @@ for tool installation.
 > which tfplugindocs
 > ```
 
+To generate documentation with `go generate`, add a directive to a Go file
+in the root of your provider project:
+
+```go
+//go:generate tfplugindocs generate
+```
+
+With `tfplugindocs` installed and on your `PATH`, run `go generate .` from
+the provider root. The command uses that directory as the provider directory;
+pass additional `generate` flags in the directive if needed.
+
 ### Usage
 
 ```shell
